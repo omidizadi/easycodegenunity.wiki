@@ -111,4 +111,4 @@ To run code generators, use the EasyCodeGen Editor Window:
 
 ## Documentation
 
-For more details, see the [Docs](Docs.md) page.
+For more details, see the [Docs](Documentation) page.
