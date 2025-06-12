@@ -2,19 +2,19 @@ Here you can find the documentation for EasyCodeGen. Each page will guide you ho
 
 ## How to generate things?
 ### Types:
-- [Classes](Classes.md)
-- [Interfaces](Interfaces.md)
-- [Structs](Structs.md)
-- [Enums](Enums.md)
+- [Classes](Classes)
+- [Interfaces](Interfaces)
+- [Structs](Structs)
+- [Enums](Enums)
 
 ### Members:
-- [Methods](Methods.md)
-- [Properties](Properties.md)
-- [Fields](Fields.md)
+- [Methods](Methods)
+- [Properties](Properties)
+- [Fields](Fields)
 
 ### Others:
-- [Attributes](Attributes.md)
-- [Comments](Comments.md)
+- [Attributes](Attributes)
+- [Comments](Comments)
 ## How to query the codebase?
-- [Types](QueryingTypes.md)
-- [Members](QueryingMembers.md)
+- [Types](QueryingTypes)
+- [Members](QueryingMembers)
