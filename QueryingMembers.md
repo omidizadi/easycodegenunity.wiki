@@ -1,6 +1,6 @@
 # Querying Members (Properties, Methods, Fields, Events)
 
-Once you have queried and identified specific types using `EasyQuery` and `EasyQueryCollection` (see [Querying Types](QueryingTypes.md)), you might need to inspect their members (properties, methods, fields, events). EasyCodeGen provides an extension method for `EasyQueryResult` to facilitate this.
+Once you have queried and identified specific types using `EasyQuery` and `EasyQueryCollection` (see [Querying Types](QueryingTypes)), you might need to inspect their members (properties, methods, fields, events). EasyCodeGen provides an extension method for `EasyQueryResult` to facilitate this.
 
 ## Querying Members of a Type
 

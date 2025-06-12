@@ -182,6 +182,6 @@ namespace MyApplication.Core
 }
 ```
 
-For adding comments (like XML documentation) and attributes to constructors, refer to the [Comments](Comments.md)
-and [Attributes](Attributes.md) documentation pages.
+For adding comments (like XML documentation) and attributes to constructors, refer to the [Comments](Comments)
+and [Attributes](Attributes) documentation pages.
 

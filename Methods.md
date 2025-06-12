@@ -221,6 +221,6 @@ You can source the body of a method from a template class using `WithBodyFromTem
 * **Async Methods**: Include `SyntaxKind.AsyncKeyword` in `WithModifiers`.
 * **Virtual/Override**: Use `SyntaxKind.VirtualKeyword` or `SyntaxKind.OverrideKeyword`.
 
-For adding comments (like XML documentation) and attributes to methods, refer to the [Comments](Comments.md)
-and [Attributes](Attributes.md) documentation pages.
+For adding comments (like XML documentation) and attributes to methods, refer to the [Comments](Comments)
+and [Attributes](Attributes) documentation pages.
 

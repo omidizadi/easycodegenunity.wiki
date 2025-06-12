@@ -158,6 +158,6 @@ namespace MyApplication.Core
 }
 ```
 
-For general information on comments and attributes, see [Comments](Comments.md) and [Attributes](Attributes.md).
+For general information on comments and attributes, see [Comments](Comments) and [Attributes](Attributes).
 
 

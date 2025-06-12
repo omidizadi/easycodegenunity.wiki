@@ -166,6 +166,6 @@ namespace MyApplication.Contracts
   which would generate `void Process() {}`. This fulfills the contract but isn't a clean abstract signature. True
   abstract signature support may require builder enhancements.
 
-For adding comments and attributes to interfaces and their members, refer to the [Comments](Comments.md)
-and [Attributes](Attributes.md) documentation pages.
+For adding comments and attributes to interfaces and their members, refer to the [Comments](Comments)
+and [Attributes](Attributes) documentation pages.
 

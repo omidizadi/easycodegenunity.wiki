@@ -202,9 +202,9 @@ namespace MyApplication.Models
 
 For more details on adding specific members, refer to their respective documentation pages:
 
-* [Fields](Fields.md)
-* [Properties](Properties.md)
-* [Methods](Methods.md)
+* [Fields](Fields)
+* [Properties](Properties)
+* [Methods](Methods)
 
-For adding comments and attributes to structs, see [Comments](Comments.md) and [Attributes](Attributes.md).
+For adding comments and attributes to structs, see [Comments](Comments) and [Attributes](Attributes).
 

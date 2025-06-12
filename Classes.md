@@ -182,10 +182,10 @@ new EasyCodeBuilder()
 
 For more details on adding specific members, refer to their respective documentation pages:
 
-* [Methods](Methods.md)
-* [Properties](Properties.md)
-* [Fields](Fields.md)
-* [Constructors](Constructors.md)
+* [Methods](Methods)
+* [Properties](Properties)
+* [Fields](Fields)
+* [Constructors](Constructors)
 
 ## Using Templates
 
@@ -193,5 +193,5 @@ You can use `WithTemplate<T>()` on `EasyCodeBuilder` to leverage pre-defined str
 class. See `_10_TemplateUsage.cs` for examples. Class-specific template functionalities are often handled by member
 builders (e.g., method body from template).
 
-For adding comments and attributes to classes, see [Comments](Comments.md) and [Attributes](Attributes.md).
+For adding comments and attributes to classes, see [Comments](Comments) and [Attributes](Attributes).
 

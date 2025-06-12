@@ -100,5 +100,5 @@ new EasyCodeBuilder()
 *   When multiple XML documentation comments are added (e.g., `WithSummaryComment`, `WithParamComment`), they are typically arranged by the Roslyn `SyntaxFactory` in a standard order (summary, then params, then returns).
 *   A single-line or multi-line comment will usually appear before the XML documentation block if both are applied to the same element, as the XML doc comments are attached as structured trivia.
 
-For adding attributes, which can also have comments or be placed near commented elements, see [Attributes](Attributes.md).
+For adding attributes, which can also have comments or be placed near commented elements, see [Attributes](Attributes).
 

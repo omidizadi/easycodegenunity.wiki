@@ -243,5 +243,5 @@ namespace MyApplication.Models
 }
 ```
 
-For adding comments and attributes to properties, see [Comments](Comments.md) and [Attributes](Attributes.md).
+For adding comments and attributes to properties, see [Comments](Comments) and [Attributes](Attributes).
 

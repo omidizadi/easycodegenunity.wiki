@@ -80,7 +80,7 @@ foreach (EasyQueryResult msgInfo in networkMessages)
 }
 ```
 
-### Example 3: Get a specific type and then find its members (see [Querying Members](QueryingMembers.md))
+### Example 3: Get a specific type and then find its members (see [Querying Members](QueryingMembers))
 
 ```csharp
 EasyQueryCollection myClassQuery = EasyQuery.WithType<MySpecificClass>();

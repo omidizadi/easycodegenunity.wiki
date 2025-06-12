@@ -210,5 +210,5 @@ namespace MyApplication.Events
 Initialization of array fields can be done using `WithInitialValue` if the expression can be parsed, or more typically
 within a constructor or method.
 
-For adding comments and attributes to fields, see [Comments](Comments.md) and [Attributes](Attributes.md).
+For adding comments and attributes to fields, see [Comments](Comments) and [Attributes](Attributes).
 

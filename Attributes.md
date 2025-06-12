@@ -119,5 +119,5 @@ If you have defined your own custom attributes, you can apply them using `WithAt
 *   **Attribute Arguments**: The `parameters` argument in `WithAttribute(string attributeName, string parameters)` is a single string. You need to format this string correctly according to how attribute arguments are written in C# (e.g., `"(\"Hello\", NamedArg = true)"`). The builder does not parse or validate the argument syntax beyond basic parentheses.
 *   **Complex Attribute Arguments**: For attributes with complex arguments like `typeof()` expressions or array initializers, you might need to ensure the string representation is exact. For example, for `typeof(MyType)`, you might pass `"(typeof(MyNamespace.MyType))"` as the parameters string.
 
-For general information on comments, which can also be applied to attributes or the elements they decorate, see [Comments](Comments.md).
+For general information on comments, which can also be applied to attributes or the elements they decorate, see [Comments](Comments).
 
