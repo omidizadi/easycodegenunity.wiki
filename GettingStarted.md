@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you set up and start using EasyCodeGen.
 
 ## Table of Contents
