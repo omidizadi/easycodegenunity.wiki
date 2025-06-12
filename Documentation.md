@@ -1,5 +1,3 @@
-# Content
-
 Here you can find the documentation for EasyCodeGen. Each page will guide you how to generate different types of code.
 
 ## How to generate things?
